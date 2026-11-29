@@ -1,1 +1,1 @@
-Deployment target: Staging
+Deployment target: Staging (production after approval)
