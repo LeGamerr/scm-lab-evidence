@@ -24,3 +24,18 @@ Most of the commands I ran affected only my local computer, including `git init`
 | **Merge** | The operation of combining commits and file changes from two branches into one. |
 | **Remote** | A hosted copy of a repository stored on another server, such as `origin` on GitHub, used for sharing and backup. |
 | **Push / Pull / Clone** | `Push` uploads local commits to a remote, `pull` downloads and integrates remote commits locally, and `clone` copies a remote repository to your computer for the first time. |
+
+## Evidence Screenshots
+
+### E1: Git Version and Config
+![Git version and config](screenshots/e1_screenshots.png)
+
+### E2: GitHub Skills Completion
+![GitHub Skills completion](screenshots/e2_screenshots1.png)(screenshots/e2_screenshots2.png)
+
+### E3: Local Branch and Merge Graph
+![Log before merge](screenshots/e3_screenshots1.png)(screenshots/e3_screenshots2.png)(screenshots/e3_screenshots3.png)
+![Log after merge](screenshots/e3_screenshots4.png)
+
+### E4: GitHub Commit History
+![GitHub commit history](screenshots/e4_screenshots1.png)(screenshots/e4_screenshots2.png)
